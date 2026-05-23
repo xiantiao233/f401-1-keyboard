@@ -1,0 +1,3 @@
+../Core/Src/mai2_led.c:30:13:ack_init	1
+../Core/Src/mai2_led.c:76:13:execute_command	28
+../Core/Src/mai2_led.c:166:6:Mai2LED_ProcessStream	9

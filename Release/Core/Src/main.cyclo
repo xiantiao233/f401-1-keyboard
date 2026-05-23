@@ -1,0 +1,9 @@
+../Core/Src/main.c:71:6:WS2812_ClearAll	2
+../Core/Src/main.c:96:6:WS2812_SetColor	3
+../Core/Src/main.c:115:6:WS2812_Send	12
+../Core/Src/main.c:142:9:move_toward	5
+../Core/Src/main.c:152:6:WS2812_Update_Fades	7
+../Core/Src/main.c:185:6:WS2812_SetButtonTarget	4
+../Core/Src/main.c:322:6:SystemClock_Config	3
+../Core/Src/main.c:210:5:main	15
+../Core/Src/main.c:371:6:Error_Handler	1
